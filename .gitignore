@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+# model weights live on the Hugging Face Hub, not in git
+weights/*
+!weights/README.md
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+outputs/*
+!outputs/.gitkeep
+# training data
+faces/
+data/
+*.zip
+.ipynb_checkpoints/

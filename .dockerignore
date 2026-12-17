@@ -1,0 +1,11 @@
+.git
+__pycache__
+*.pyc
+.venv
+venv
+outputs
+faces
+data
+training/kaggle_training.ipynb
+*.pt
+.streamlit/secrets.toml
